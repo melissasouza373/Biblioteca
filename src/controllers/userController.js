@@ -66,21 +66,18 @@ const userController = {
             });
         }
     },
-    criar: async (req, res) => {
-        const { name, email, password } = req.body;
-
-        const hashedPassword = await userService.hashPassword(password);
-
-        const user = new User(name, email, hashedPassword);
-
+        criar: async (req, res) => {
         try {
-            // validação simples para garantir que name e email não estejam vazios
-            if (name.trim() === "" || email.trim() === "" || password.trim() === "") {
+            const { name, email, password } = req.body;
+
+            if (!name || !email || !password || name.trim() === "" || email.trim() === "" || password.trim() === "") {
                 return res.status(400).json({
                     message: "Nome, email e senha são obrigatórios"
                 });
             }
 
+            const hashedPassword = await userService.hashPassword(password);
+            const user = new User(name, email, hashedPassword);
             const resultado = await userService.criarUsuario(user);
 
             res.status(201).json({
@@ -98,6 +95,7 @@ const userController = {
             });
         }
     },
+
     atualizar: async (req, res) => {
         const userId = Number(req.params.id);
         const { name, email, password } = req.body;

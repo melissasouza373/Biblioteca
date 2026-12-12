@@ -3,6 +3,7 @@ import jwt from 'jsonwebtoken';
 import 'dotenv/config';
 import userService from '../services/userService.js';
 
+
 const authController = {
     login: async (req, res) => {
         try {
