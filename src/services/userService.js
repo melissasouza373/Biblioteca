@@ -42,6 +42,8 @@ const userService = {
         }
     },
     criarUsuario: async (user) => {
+        console.log(user.name, user.email, user.password);
+        
         try {
             const resultado = await userRepository.criar(user.name, user.email, user.password);
             return resultado;
@@ -52,7 +54,7 @@ const userService = {
     },
     atualizarUsuario: async (user) => {
         try {
-            const resultado = await userRepository.atualizar(user.id, user.name, user.email, user.password);
+            const resultado = await userRepository.atualizar(user.id, user.nome, user.email, user.password);
             return resultado;
         } catch (error) {
             console.error(error);
