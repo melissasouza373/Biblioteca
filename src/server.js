@@ -5,6 +5,7 @@ import userRoutes from './routes/userRoutes.js';
 import authRoutes from './routes/authRoutes.js';
 import clienteRoutes from './routes/clienteRoutes.js';
 import autorRoutes from './routes/autorRoutes.js';
+import editoraRoutes from './routes/editoraRoutes.js';
 
 const port = 3000;
 
@@ -15,6 +16,7 @@ app.use('/users', userRoutes);
 app.use('/auth', authRoutes);
 app.use('/clientes', clienteRoutes);
 app.use('/autor', autorRoutes);
+app.use('/editora', editoraRoutes);
 
 app.listen(port, () => {
     console.log(`Servidor rodando na porta ${port}`);
