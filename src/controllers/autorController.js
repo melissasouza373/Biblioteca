@@ -1,4 +1,4 @@
-import Autor from "../models/autor.js";
+import Autor from "../models/Autor.js";
 import autorService from "../services/autorService.js";
 import userService from "../services/userService.js";
 
