@@ -82,6 +82,8 @@ const userController = {
                 });
             }
 
+            const hashedPassword = await userService.hashPassword(password);
+            const user = new User(name, email, hashedPassword);
             const resultado = await userService.criarUsuario(user);
 
             res.status(201).json({
@@ -99,6 +101,7 @@ const userController = {
             });
         }
     },
+
     atualizar: async (req, res) => {
         const userId = Number(req.params.id);
         const { nome, email, password } = req.body;
