@@ -66,7 +66,6 @@ const userController = {
         }
     },
     criar: async (req, res) => {
-        
         const { nome, email, password } = req.body;
 
         console.log(nome, email, password);

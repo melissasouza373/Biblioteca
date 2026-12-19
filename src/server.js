@@ -4,6 +4,7 @@ import mysql from 'mysql2/promise';
 import userRoutes from './routes/userRoutes.js';
 import authRoutes from './routes/authRoutes.js';
 import clienteRoutes from './routes/clienteRoutes.js';
+import autorRoutes from './routes/autorRoutes.js';
 
 const port = 3000;
 
@@ -13,6 +14,7 @@ app.use(express.json());
 app.use('/users', userRoutes);
 app.use('/auth', authRoutes);
 app.use('/clientes', clienteRoutes);
+app.use('/autor', autorRoutes);
 
 app.listen(port, () => {
     console.log(`Servidor rodando na porta ${port}`);
