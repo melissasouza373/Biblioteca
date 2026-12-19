@@ -8,4 +8,5 @@ livrosRoutes.put('/:id', livrosController.atualizar);
 livrosRoutes.delete('/:id', livrosController.deletar);
 livrosRoutes.get('/', livrosController.selecionar);
 livrosRoutes.get('/:id', livrosController.selecionarPorId);
+
 export default livrosRoutes;

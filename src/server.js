@@ -7,6 +7,7 @@ import clienteRoutes from './routes/clienteRoutes.js';
 import autorRoutes from './routes/autorRoutes.js';
 import editoraRoutes from './routes/editoraRoutes.js';
 import livrosRoutes from './routes/livrosRoutes.js';
+import emprestimoRoutes from './routes/emprestimoRoutes.js';
 
 const port = 3000;
 
@@ -19,6 +20,7 @@ app.use('/clientes', clienteRoutes);
 app.use('/autor', autorRoutes);
 app.use('/editora', editoraRoutes);
 app.use('/livros', livrosRoutes);
+app.use('/emprestimo', emprestimoRoutes);
 
 app.listen(port, () => {
     console.log(`Servidor rodando na porta ${port}`);
