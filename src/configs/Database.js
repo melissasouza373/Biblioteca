@@ -7,10 +7,13 @@ const pool = mysql.createPool({
 	user: process.env.DB_USER || 'root',
 	password: process.env.DB_PASSWORD || '1234',
 	database: process.env.DB_NAME || 'projeto_final_biblioteca',
-    port: process.env.DB_PORT || 3306,
+	port: process.env.DB_PORT || 3306,
 	waitForConnections: true,
 	connectionLimit: 10,
 	queueLimit: 0,
+	ssl: {
+		rejectUnauthorized: false
+	}
 });
 
 export default pool;
