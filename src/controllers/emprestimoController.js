@@ -1,4 +1,4 @@
-import emprestimoService from '../services/Emprestimo.js';
+import emprestimoService from '../services/emprestimo.js';
 import Emprestimo from '../models/Emprestimo.js';
 
 
